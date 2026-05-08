@@ -1,0 +1,11 @@
+[run]
+omit =
+    dummy_data_tool.py
+    config.py
+    tests/*
+
+[report]
+omit =
+    dummy_data_tool.py
+    config.py
+    tests/*
